@@ -2,11 +2,11 @@
 
 **A free Fortnite optimizer for Windows 10 and 11 that shows what it changes, and can undo every tweak.**
 
-[Download for Windows](https://github.com/joshkedinger-ops/nebula-tuning/releases/latest/download/NebulaTuning-Setup.exe) ·
+[Download for Windows](https://github.com/NebulaTuning/nebula-tuning/releases/latest/download/NebulaTuning-Setup.exe) ·
 [Website](https://nebula-tuning.netlify.app/) ·
-[Online Fortnite ping test](https://joshkedinger-ops.github.io/nebula-tuning/ping-test.html) · [CPU or GPU? Bottleneck test](https://joshkedinger-ops.github.io/nebula-tuning/bottleneck-test.html)
+[Online Fortnite ping test](https://nebula-tuning.netlify.app/ping-test.html) · [CPU or GPU? Bottleneck test](https://nebula-tuning.netlify.app/bottleneck-test.html)
 
-![Nebula's home page with a score, live graphs and one suggested tweak](https://joshkedinger-ops.github.io/nebula-tuning/shots/home.jpg)
+![Nebula's home page with a score, live graphs and one suggested tweak](https://nebula-tuning.netlify.app/shots/home.jpg)
 
 ## What it does
 
@@ -23,7 +23,7 @@
 - **Mouse Lab.** Shows how often your mouse really reports its position, up to 8000 Hz.
 - **Your own nebula.** Your PC paints the background. Roll until you like one, or type a friend's number to get theirs.
 - **Ten popular tweaks we removed**, because they can't help Fortnite.
-  [The list, with sources](https://joshkedinger-ops.github.io/nebula-tuning/guides/fortnite-tweaks-that-do-nothing.html).
+  [The list, with sources](https://nebula-tuning.netlify.app/guides/fortnite-tweaks-that-do-nothing.html).
 
 ## What it never does
 
@@ -50,6 +50,6 @@ is for.
 
 ## Questions and problems
 
-[Open an issue](https://github.com/joshkedinger-ops/nebula-tuning/issues). This repository holds the downloads; the source code isn't public.
+[Open an issue](https://github.com/NebulaTuning/nebula-tuning/issues). This repository holds the downloads; the source code isn't public.
 
 Not affiliated with Epic Games. Fortnite is a trademark of Epic Games, Inc.
